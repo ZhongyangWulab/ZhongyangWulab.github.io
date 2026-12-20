@@ -100,6 +100,15 @@
     .publication h3 { font-family:Georgia,"Times New Roman",serif; font-size:24px; }
     .publication p { color:var(--muted); }
     .publication-links { display:flex; flex-wrap:wrap; gap:18px; margin-top:16px; }
+    .publication-subhead { margin:48px 0 20px; font-family:Georgia,"Times New Roman",serif; font-size:31px; }
+    .publication-list { border-top:1px solid var(--line); }
+    .publication-item { display:grid; grid-template-columns:78px 1fr auto; gap:22px; align-items:start; padding:24px 0; border-bottom:1px solid var(--line); }
+    .publication-year { color:var(--blue); font-size:14px; font-weight:800; letter-spacing:.06em; }
+    .publication-details h3 { margin:0 0 7px; font-family:Georgia,"Times New Roman",serif; font-size:21px; line-height:1.28; }
+    .publication-details p { margin:0; color:var(--muted); font-size:14px; line-height:1.55; }
+    .publication-journal { color:var(--navy); font-style:italic; }
+    .publication-doi { padding-top:3px; color:var(--blue); font-size:14px; font-weight:750; text-decoration:none; white-space:nowrap; }
+    .publication-doi:hover { text-decoration:underline; }
     .news-list { display:grid; gap:16px; max-width:900px; }
     .news-item { display:grid; grid-template-columns:150px 1fr; gap:28px; padding:24px 0; border-top:1px solid var(--line); }
     .news-item:last-child { border-bottom:1px solid var(--line); }
@@ -136,6 +145,8 @@
       .profile img { width:115px; }
       .join { grid-template-columns:1fr; }
       .news-item { grid-template-columns:1fr; gap:6px; }
+      .publication-item { grid-template-columns:60px 1fr; gap:14px; }
+      .publication-doi { grid-column:2; padding-top:0; }
       .news-gallery { grid-template-columns:1fr; }
       .news-gallery { grid-template-rows:none; }
       .news-gallery img,.news-gallery img:first-child { height:280px; grid-row:auto; }
@@ -177,10 +188,10 @@
   <main>
     <section id="research">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow">Research</p><h2>How tissue environments shape myeloid-cell states</h2><p>When monocytes leave the bloodstream and enter tissues, they encounter diverse and constantly changing environments. During infection, injury, and disease, local changes in pH, oxygen availability, and metabolite concentrations create new challenges for immune cells. How do immune cells sense these changes? How do their surroundings shape their identity and function? And what do they remember when the environment recovers? Our laboratory combines immunology, epigenetics, and biophysics to uncover how tissue environments regulate nuclear organization, gene expression, and myeloid-cell fate.</p></div>
+        <div class="section-head"><p class="eyebrow">Research</p><h2>How tissue environments shape myeloid-cell states</h2><p>We study how pH and other physiological variables are sensed, decoded across molecular layers, and translated into myeloid-cell differentiation, inflammatory function, memory, and recovery.</p></div>
         <div class="cards">
-          <article class="card"><span class="number">01</span><h3>Sensing tissue environments</h3><img class="research-diagram" src="assets/sensing-v3.svg" alt="Immune cells sensing physicochemical cues in the tissue microenvironment"><p>How do myeloid cells detect acidity and other physicochemical changes in their local environment? We investigate how pH, metabolites, and other physicochemical cues regulate nuclear organization and gene expression.</p></article>
-          <article class="card"><span class="number">02</span><h3>Shaping myeloid-cell states</h3><img class="research-diagram" src="assets/cell-states-v3.svg" alt="Environmental and inflammatory signals shaping distinct immune-cell states"><p>How do monocytes acquire distinct identities in different tissues? We explore how environmental and inflammatory signals reshape chromatin, transcription, and macrophage function.</p></article>
+          <article class="card"><span class="number">01</span><h3>Sensing tissue physiology</h3><img class="research-diagram" src="assets/sensing-v3.svg" alt="Immune cells sensing physicochemical cues in the tissue microenvironment"><p>How do myeloid cells detect acidity and other physicochemical changes in their local environment? We investigate pH-sensitive condensates and nuclear sensing mechanisms.</p></article>
+          <article class="card"><span class="number">02</span><h3>Building immune-cell states</h3><img class="research-diagram" src="assets/cell-states-v3.svg" alt="Environmental and inflammatory signals shaping distinct immune-cell states"><p>How are environmental signals integrated with inflammatory and tissue cues to shape transcription, chromatin organization, and myeloid-cell fate?</p></article>
           <article class="card"><span class="number">03</span><h3>Adaptation, memory, and recovery</h3><img class="research-diagram" src="assets/recovery-v3.svg" alt="Immune-cell adaptation, memory, and recovery after tissue stress"><p>What persists after the tissue environment recovers, and how do aging and disease alter immune-cell adaptation and state reconstruction?</p></article>
         </div>
       </div>
@@ -254,8 +265,17 @@
 
     <section id="publications">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow">Selected publication</p><h2>Featured work</h2></div>
+        <div class="section-head"><p class="eyebrow">Selected publications</p><h2>Featured work</h2></div>
         <article class="publication"><span class="journal">CELL · 2025</span><h3>Regulation of inflammatory responses by pH-dependent transcriptional condensates</h3><p>Wu Z., Pope S.D., et al. This study identifies transcriptional condensates as intracellular pH sensors that translate tissue acidity into gene-specific inflammatory responses.</p><div class="publication-links"><a href="https://doi.org/10.1016/j.cell.2025.06.033" target="_blank" rel="noopener">View article</a><a href="https://pubmed.ncbi.nlm.nih.gov/40680734/" target="_blank" rel="noopener">PubMed</a><a href="https://scholar.google.com/scholar?q=Regulation+of+inflammatory+responses+by+pH-dependent+transcriptional+condensates" target="_blank" rel="noopener">Google Scholar</a></div></article>
+        <h3 class="publication-subhead">Additional selected publications</h3>
+        <div class="publication-list">
+          <article class="publication-item"><span class="publication-year">2026</span><div class="publication-details"><h3>Protocol for immunofluorescence detection and quantitative analysis of pH-dependent transcriptional condensates</h3><p><strong>Wu Z.</strong>, Raghunathan K., Zhong Z., Thiagarajah J., Zhou X. <span class="publication-journal">STAR Protocols</span> 7, 104425.</p></div><a class="publication-doi" href="https://doi.org/10.1016/j.xpro.2026.104425" target="_blank" rel="noopener">View article</a></article>
+          <article class="publication-item"><span class="publication-year">2025</span><div class="publication-details"><h3>Epigenetic silencing of interleukin-10 by host-derived oxidized phospholipids supports a lethal inflammatory response to infections</h3><p>Di Gioia M., Poli V., Tan P.J., et al., <strong>Wu Z.</strong>, et al. <span class="publication-journal">Immunity</span> 58, 2190–2207.e13.</p></div><a class="publication-doi" href="https://doi.org/10.1016/j.immuni.2025.06.017" target="_blank" rel="noopener">View article</a></article>
+          <article class="publication-item"><span class="publication-year">2025</span><div class="publication-details"><h3>A niche-dependent redox rheostat regulates epithelial stem cell fate</h3><p>Chen X., Raghunathan K., Bao B., et al., <strong>Wu Z.</strong>, et al. <span class="publication-journal">Nature Communications</span> 16, 11713.</p></div><a class="publication-doi" href="https://doi.org/10.1038/s41467-025-66636-5" target="_blank" rel="noopener">View article</a></article>
+          <article class="publication-item"><span class="publication-year">2022</span><div class="publication-details"><h3>Phase separation of RNA-binding protein promotes polymerase binding and transcription</h3><p>Shao W., Bi X., Pan Y., et al., <strong>Wu Z.</strong>, et al. <span class="publication-journal">Nature Chemical Biology</span> 18, 70–80.</p></div><a class="publication-doi" href="https://doi.org/10.1038/s41589-021-00904-5" target="_blank" rel="noopener">View article</a></article>
+          <article class="publication-item"><span class="publication-year">2021</span><div class="publication-details"><h3>Homotypic clustering of L1 and B1/Alu repeats compartmentalizes the 3D genome</h3><p>Lu J.Y., Chang L., Li T., et al., <strong>Wu Z.</strong>, et al. <span class="publication-journal">Cell Research</span> 31, 613–630.</p></div><a class="publication-doi" href="https://doi.org/10.1038/s41422-020-00466-6" target="_blank" rel="noopener">View article</a></article>
+          <article class="publication-item"><span class="publication-year">2020</span><div class="publication-details"><h3>DEAD-box helicase 18 counteracts PRC2 to safeguard ribosomal DNA in pluripotency regulation</h3><p>Zhang H., <strong>Wu Z.</strong>, Lu J.Y., et al. <span class="publication-journal">Cell Reports</span> 30, 81–97.e7.</p></div><a class="publication-doi" href="https://doi.org/10.1016/j.celrep.2019.12.021" target="_blank" rel="noopener">View article</a></article>
+        </div>
       </div>
     </section>
 
