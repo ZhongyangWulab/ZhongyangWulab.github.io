@@ -74,6 +74,7 @@
     .number { color:var(--cyan); font-size:13px; font-weight:850; letter-spacing:.12em; }
     h3 { margin:10px 0 10px; font-size:20px; line-height:1.35; }
     .card p { margin:0; color:var(--muted); }
+    .research-diagram { display:block; width:100%; height:auto; aspect-ratio:4 / 3; object-fit:contain; margin:18px auto 22px; }
     .profile { display:grid; grid-template-columns:155px 1fr; gap:30px; align-items:start; max-width:900px; }
     .profile img { width:155px; border-radius:10px; }
     .profile h3 { margin-top:0; font-size:25px; }
@@ -178,9 +179,9 @@
       <div class="wrap">
         <div class="section-head"><p class="eyebrow">Research</p><h2>How tissue environments shape myeloid-cell states</h2><p>We study how pH and other physiological variables are sensed, decoded across molecular layers, and translated into myeloid-cell differentiation, inflammatory function, memory, and recovery.</p></div>
         <div class="cards">
-          <article class="card"><span class="number">01</span><h3>Sensing tissue physiology</h3><p>How do myeloid cells detect acidity and other physicochemical changes in their local environment? We investigate pH-sensitive condensates and nuclear sensing mechanisms.</p></article>
-          <article class="card"><span class="number">02</span><h3>Building immune-cell states</h3><p>How are environmental signals integrated with inflammatory and tissue cues to shape transcription, chromatin organization, and myeloid-cell fate?</p></article>
-          <article class="card"><span class="number">03</span><h3>Adaptation, memory, and recovery</h3><p>What persists after the tissue environment recovers, and how do aging and disease alter immune-cell adaptation and state reconstruction?</p></article>
+          <article class="card"><span class="number">01</span><h3>Sensing tissue physiology</h3><img class="research-diagram" src="assets/sensing-v3.svg" alt="Immune cells sensing physicochemical cues in the tissue microenvironment"><p>How do myeloid cells detect acidity and other physicochemical changes in their local environment? We investigate pH-sensitive condensates and nuclear sensing mechanisms.</p></article>
+          <article class="card"><span class="number">02</span><h3>Building immune-cell states</h3><img class="research-diagram" src="assets/cell-states-v3.svg" alt="Environmental and inflammatory signals shaping distinct immune-cell states"><p>How are environmental signals integrated with inflammatory and tissue cues to shape transcription, chromatin organization, and myeloid-cell fate?</p></article>
+          <article class="card"><span class="number">03</span><h3>Adaptation, memory, and recovery</h3><img class="research-diagram" src="assets/recovery-v3.svg" alt="Immune-cell adaptation, memory, and recovery after tissue stress"><p>What persists after the tissue environment recovers, and how do aging and disease alter immune-cell adaptation and state reconstruction?</p></article>
         </div>
       </div>
     </section>
@@ -260,13 +261,13 @@
 
     <section id="news">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow">News</p><h2>News</h2></div>
+        <div class="section-head"><p class="eyebrow">News</p><h2>News &amp; updates</h2></div>
         <div class="news-list">
           <article class="news-item news-feature">
             <div class="news-date">November 10, 2026</div>
             <div>
               <h3>Our first lab lunch</h3>
-              <p>We gathered for the first group lunch and shared hot pot together—a warm beginning for our growing team.</p>
+              <p>The Wu Lab gathered for its first group lunch and shared hot pot together—a warm beginning for our growing team.</p>
               <img class="news-photo" src="assets/wu-lab-first-hotpot-lunch.jpg" alt="Members of the Wu Laboratory at their first group lunch on November 10, 2026">
             </div>
           </article>
